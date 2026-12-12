@@ -102,7 +102,7 @@ Enter the VM username and password when prompted.
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1919" height="1036" alt="image" src="https://github.com/user-attachments/assets/eb5804f5-3c76-4cdd-91e2-41e2b11ad222" />
 </p>
 <p>
   Once connected, open a browser inside the virtual machine.
