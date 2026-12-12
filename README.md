@@ -98,10 +98,6 @@ Select Connect, then RDP.
 Download the RDP file and open it.
 
 Enter the VM username and password when prompted.
-
-Once connected, open a browser inside the virtual machine.
-
-Visit WhatIsMyIPAddress.com and record the displayed IP address and location.
 </p>
 <br />
 
@@ -109,6 +105,10 @@ Visit WhatIsMyIPAddress.com and record the displayed IP address and location.
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
+  Once connected, open a browser inside the virtual machine.
+
+Visit WhatIsMyIPAddress.com and record the displayed IP address and location.
+
 Show the IP lookup from inside the VM, with private information hidden.
 <br />
 
