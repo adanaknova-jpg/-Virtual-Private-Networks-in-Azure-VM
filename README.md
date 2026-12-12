@@ -86,7 +86,9 @@ Select Review + Create, then Create.
 
 <p>
 <img width="1927" height="909" alt="image" src="https://github.com/user-attachments/assets/0276ba62-6bf9-4b83-820e-3637fa4ca242" />
-<img width="1927" height="909" alt="image" src="https://github.com/user-attachments/assets/102b379d-c912-4279-b530-4a8113b1a302" />
+<img width="424" height="272" alt="image" src="https://github.com/user-attachments/assets/0d9ee4f5-1981-4e39-9cd8-4019836ed81a" />
+<img width="468" height="420" alt="image" src="https://github.com/user-attachments/assets/6d97bb5d-8e5f-4f17-973e-941fc8d8b082" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2100553d-f3f0-4a40-b06e-5ac0ae93f11d" />
 </p>
 <p>
 Show the Windows desktop running inside your Azure VM. Open the virtual machine in the Azure Portal.
