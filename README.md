@@ -63,7 +63,7 @@ Select Review + Create, then Create.
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/0170f76f-cb59-494a-985b-f7afa8d22d55" />
 </p>
 <p>
 Show the VM overview and its selected region in Azure. In the Azure Portal, search for Virtual machines.
