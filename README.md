@@ -162,7 +162,7 @@ Disconnect the VPN and compare the results.
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/cee47be5-f50d-48b2-80ff-c7728247d78e" />
 </p>
 <p>
 Return to the Azure Portal.
