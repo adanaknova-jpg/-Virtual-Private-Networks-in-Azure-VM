@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.imgur.com/Ua7udoS.png" alt="Traffic Examination"/>
+<img width="2560" height="1638" alt="image" src="https://github.com/user-attachments/assets/50c5c86f-992b-4506-9ea4-3498244b9909" />
 </p>
 
 <h1>Virtual Private Networks in Azure VM</h1>
