@@ -47,7 +47,17 @@ Record the displayed public IP address and location for comparison.
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Show your new RG-VPN-Lab resource group in Azure.
+Show your new RG-VPN-Lab resource group in Azure. Sign in to the Azure Portal.
+
+Search for Resource groups.
+
+Select Create.
+
+Enter RG-VPN-Lab as the resource group name.
+
+Select a region in a different country from my current location, if available.
+
+Select Review + Create, then Create.
 </p>
 <br />
 
