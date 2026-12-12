@@ -32,7 +32,7 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 <h2>Actions and Observations</h2>
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1905" height="905" alt="image" src="https://github.com/user-attachments/assets/a20b6456-76d2-4a65-a9d6-c67412e88d7a" />
 </p>
 <p>
 Show WhatIsMyIPAddress open on your personal computer. Record the IP privately; redact it in the portfolio. On my personal computer, open a web browser.
