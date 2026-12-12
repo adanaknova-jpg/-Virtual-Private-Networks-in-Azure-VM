@@ -45,8 +45,7 @@ Record the displayed public IP address and location for comparison.
 
 <p>
 <img width="1916" height="912" alt="image" src="https://github.com/user-attachments/assets/00ea974c-6103-4150-ac47-90bd473fb088" />
-<img width="1916" height="912" alt="image" src="https://github.com/user-attachments/assets/c1cbf1fb-2b5b-4094-b65e-b1b979b379a4" />
-
+<img width="1916" height="881" alt="image" src="https://github.com/user-attachments/assets/4a43e887-999b-40e7-80b4-fdc728c5ebe7" />
 </p>
 <p>
 Show your new RG-VPN-Lab resource group in Azure. Sign in to the Azure Portal.
