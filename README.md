@@ -157,13 +157,7 @@ Observe any differences in language, regional content, or website location.
 
 Disconnect the VPN and compare the results.
 
-Return to the Azure Portal.
 
-Open Resource groups, select RG-VPN-Lab, and select Delete resource group.
-
-Enter the resource group name to confirm deletion.
-
-Verify that the resource group no longer appears.
 </p>
 <br />
 
@@ -171,6 +165,13 @@ Verify that the resource group no longer appears.
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
+Return to the Azure Portal.
+
+Open Resource groups, select RG-VPN-Lab, and select Delete resource group.
+
+Enter the resource group name to confirm deletion.
+
+Verify that the resource group no longer appears.
 Show that your resource group has been deleted.
 </p>
 <br />
