@@ -2,7 +2,7 @@
 <img src="https://i.imgur.com/Ua7udoS.png" alt="Traffic Examination"/>
 </p>
 
-<h1>Network Security Groups (NSGs) and Inspecting Traffic Between Azure Virtual Machines</h1>
+<h1>Virtual Private Networks in Azure VM</h1>
 This project demonstrates how to create and access a Windows 10 virtual machine in Microsoft Azure, connect to a VPN, and compare public IP addresses and website locations.
 
 
@@ -15,9 +15,8 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 
 - Microsoft Azure (Virtual Machines/Compute)
 - Remote Desktop
-- Various Command-Line Tools
-- Various Network Protocols (SSH, RDH, DNS, HTTP/S, ICMP)
-- Wireshark (Protocol Analyzer)
+- Proton VPN
+- WhatIsMyIPAddress.com
 
 <h2>Operating Systems Used </h2>
 
