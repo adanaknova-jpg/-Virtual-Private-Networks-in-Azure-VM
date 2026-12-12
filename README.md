@@ -65,7 +65,21 @@ Select Review + Create, then Create.
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Show the VM overview and its selected region in Azure.
+Show the VM overview and its selected region in Azure. In the Azure Portal, search for Virtual machines.
+
+Select Create, then Azure virtual machine.
+
+Select the RG-VPN-Lab resource group.
+
+Enter VPN-Windows10 as the virtual machine name.
+
+Choose an available Windows 10 image and an eligible VM size.
+
+Create a username and password.
+
+Allow RDP access only from my own public IP address.
+
+Select Review + Create, then Create.
 </p>
 <br />
 
@@ -73,7 +87,17 @@ Show the VM overview and its selected region in Azure.
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Show the Windows desktop running inside your Azure VM.
+Show the Windows desktop running inside your Azure VM. Open the virtual machine in the Azure Portal.
+
+Select Connect, then RDP.
+
+Download the RDP file and open it.
+
+Enter the VM username and password when prompted.
+
+Once connected, open a browser inside the virtual machine.
+
+Visit WhatIsMyIPAddress.com and record the displayed IP address and location.
 </p>
 <br />
 
@@ -88,7 +112,17 @@ Show the IP lookup from inside the VM, with private information hidden.
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Show the Proton VPN application installed inside the VM.
+Show the Proton VPN application installed inside the VM. On my personal computer, visit Proton VPN and create a free account.
+
+Inside the virtual machine, visit Proton VPN's Windows download page.
+
+Download and install the Windows application.
+
+Open Proton VPN and sign in.
+
+Connect to an available server in a different country.
+
+Visit WhatIsMyIPAddress.com again and record the new IP address and location.
 </p>
 <br />
 
@@ -104,7 +138,19 @@ Show Proton VPN connected to your selected country.
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Show differences in Google, Amazon, or Disney with the VPN connected.
+Show differences in Google, Amazon, or Disney with the VPN connected. While connected to the VPN, visit Google and Amazon.
+
+Observe any differences in language, regional content, or website location.
+
+Disconnect the VPN and compare the results.
+
+Return to the Azure Portal.
+
+Open Resource groups, select RG-VPN-Lab, and select Delete resource group.
+
+Enter the resource group name to confirm deletion.
+
+Verify that the resource group no longer appears.
 </p>
 <br />
 
