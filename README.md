@@ -3,7 +3,7 @@
 </p>
 
 <h1>Virtual Private Networks in Azure VM</h1>
-This project demonstrates how to create and access a Windows 10 virtual machine in Microsoft Azure, connect to a VPN, and compare public IP addresses and website locations.
+This project demonstrates how to create and access a Windows 11 virtual machine in Microsoft Azure, connect to a VPN, and compare public IP addresses and website locations.
 
 
 
