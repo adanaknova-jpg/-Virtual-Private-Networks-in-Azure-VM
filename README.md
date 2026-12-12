@@ -145,8 +145,7 @@ Show Proton VPN connected to your selected country.
 
 <p>
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/5a910c2c-2525-4e13-b1fd-bf608b424db4" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a04f9cf7-54d6-4e02-bbf2-2eb38d21b644" />
-
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/bb665a6f-7bc3-435f-bd15-5ecdc518fd27" />
 </p>
 <p>
 Show differences in Google, Amazon, or Disney with the VPN connected. While connected to the VPN, visit Google and Amazon.
