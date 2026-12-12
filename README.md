@@ -113,7 +113,9 @@ Show the IP lookup from inside the VM, with private information hidden.
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2fc8c5d3-6c71-40dc-8904-5f5e91510e50" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/22a5e6ce-c43b-4687-85a6-346a4736d705" />
+
 </p>
 <p>
 Show the Proton VPN application installed inside the VM. On my personal computer, visit Proton VPN and create a free account.
