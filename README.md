@@ -32,6 +32,7 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 <h2>Walkthrough Demonstration</h2>
 
 <p>
+1. Check My Local IP Address
 <img width="1905" height="905" alt="image" src="https://github.com/user-attachments/assets/a20b6456-76d2-4a65-a9d6-c67412e88d7a" />
 </p>
 <p>
@@ -44,6 +45,7 @@ Record the displayed public IP address and location for comparison.
 <br />
 
 <p>
+2. Create an Azure Resource Group
 <img width="1916" height="912" alt="image" src="https://github.com/user-attachments/assets/00ea974c-6103-4150-ac47-90bd473fb088" />
 <img width="1916" height="881" alt="image" src="https://github.com/user-attachments/assets/4a43e887-999b-40e7-80b4-fdc728c5ebe7" />
 </p>
@@ -63,6 +65,7 @@ Select Review + Create, then Create.
 <br />
 
 <p>
+3. Create a Windows 10 Virtual Machine
 <img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/0170f76f-cb59-494a-985b-f7afa8d22d55" />
 </p>
 <p>
@@ -85,6 +88,7 @@ Select Review + Create, then Create.
 <br />
 
 <p>
+4. Connect to the Virtual Machine
 <img width="1927" height="909" alt="image" src="https://github.com/user-attachments/assets/0276ba62-6bf9-4b83-820e-3637fa4ca242" />
 <img width="424" height="272" alt="image" src="https://github.com/user-attachments/assets/0d9ee4f5-1981-4e39-9cd8-4019836ed81a" />
 <img width="468" height="420" alt="image" src="https://github.com/user-attachments/assets/6d97bb5d-8e5f-4f17-973e-941fc8d8b082" />
@@ -113,6 +117,7 @@ Show the IP lookup from inside the VM, with private information hidden.
 <br />
 
 <p>
+5. Install and Connect to Proton VPN
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2fc8c5d3-6c71-40dc-8904-5f5e91510e50" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/22a5e6ce-c43b-4687-85a6-346a4736d705" />
 <img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/ddbc0021-82f6-426b-a196-f37483f8021c" />
@@ -144,6 +149,7 @@ Show Proton VPN connected to your selected country.
 <br />
 
 <p>
+6. Compare Website Locations and Clean Up
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/5a910c2c-2525-4e13-b1fd-bf608b424db4" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/bb665a6f-7bc3-435f-bd15-5ecdc518fd27" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/546d1321-727d-4c81-8126-f763ddb2ff9a" />
