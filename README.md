@@ -22,14 +22,14 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 
 - Windows 11 
 
-<h2>High-Level Steps</h2>
+<h2>Overview of Steps</h2>
 
 - Step 1-3 Create Virtual Machine in Azure
 - Step 4 Connect through Remote Desktop
 - Step 5-6 Install and Test Proton VPN
 - Step 7-8 Delete Azure Resources
 
-<h2>Actions and Observations</h2>
+<h2>Walkthrough Demonstration</h2>
 
 <p>
 <img width="1905" height="905" alt="image" src="https://github.com/user-attachments/assets/a20b6456-76d2-4a65-a9d6-c67412e88d7a" />
