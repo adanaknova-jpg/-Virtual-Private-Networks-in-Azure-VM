@@ -35,7 +35,11 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Show WhatIsMyIPAddress open on your personal computer. Record the IP privately; redact it in the portfolio.
+Show WhatIsMyIPAddress open on your personal computer. Record the IP privately; redact it in the portfolio. On my personal computer, open a web browser.
+
+Visit WhatIsMyIPAddress.com.
+
+Record the displayed public IP address and location for comparison.
 </p>
 <br />
 
