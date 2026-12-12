@@ -20,8 +20,7 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 
 <h2>Operating Systems Used </h2>
 
-- Windows 10 (21H2)
-- Ubuntu Server 20.04
+- Windows 11 
 
 <h2>High-Level Steps</h2>
 
