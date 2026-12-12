@@ -7,9 +7,7 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 
 
 
-<h2>Video Demonstration</h2>
 
-- ### [YouTube: Azure Virtual Machines, Wireshark, and Network Security Groups](https://www.youtube.com)
 
 <h2>Environments and Technologies Used</h2>
 
@@ -27,7 +25,7 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 - Step 1-3 Create Virtual Machine in Azure
 - Step 4 Connect through Remote Desktop
 - Step 5-6 Install and Test Proton VPN
-- Step 7-8 Delete Azure Resources
+- Step 7 Delete Azure Resources
 
 <h2>Walkthrough Demonstration</h2>
 
@@ -36,11 +34,7 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 <img width="1905" height="905" alt="image" src="https://github.com/user-attachments/assets/a20b6456-76d2-4a65-a9d6-c67412e88d7a" />
 </p>
 <p>
-Show WhatIsMyIPAddress open on your personal computer. Record the IP privately; redact it in the portfolio. On my personal computer, open a web browser.
-
-Visit WhatIsMyIPAddress.com.
-
-Record the displayed public IP address and location for comparison.
+Show WhatIsMyIPAddress open on your personal computer. Record the IP privately; redact it in the portfolio. On my personal computer, open a web browser. --> Visit WhatIsMyIPAddress.com. --> Record the displayed public IP address and location for comparison.
 </p>
 <br />
 
@@ -50,17 +44,7 @@ Record the displayed public IP address and location for comparison.
 <img width="1916" height="881" alt="image" src="https://github.com/user-attachments/assets/4a43e887-999b-40e7-80b4-fdc728c5ebe7" />
 </p>
 <p>
-Show your new RG-VPN-Lab resource group in Azure. Sign in to the Azure Portal.
-
-Search for Resource groups.
-
-Select Create.
-
-Enter RG-VPN-Lab as the resource group name.
-
-Select a region in a different country from my current location, if available.
-
-Select Review + Create, then Create.
+Show your new RG-VPN-Lab resource group in Azure. Sign in to the Azure Portal. --> Search for Resource groups. --> Select Create. --> Enter VPN-Lab as the resource group name. --> Select a region. --> Select Review + Create, then Create.
 </p>
 <br />
 
@@ -69,39 +53,19 @@ Select Review + Create, then Create.
 <img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/0170f76f-cb59-494a-985b-f7afa8d22d55" />
 </p>
 <p>
-Show the VM overview and its selected region in Azure. In the Azure Portal, search for Virtual machines.
-
-Select Create, then Azure virtual machine.
-
-Select the RG-VPN-Lab resource group.
-
-Enter VPN-Windows10 as the virtual machine name.
-
-Choose an available Windows 10 image and an eligible VM size.
-
-Create a username and password.
-
-Allow RDP access only from my own public IP address.
-
-Select Review + Create, then Create.
+Show the VM overview and its selected region in Azure. In the Azure Portal, search for Virtual machines. --> Select Create, then Azure virtual machine. --> Select the VPN-Lab resource group. --> Enter vpn-test as the virtual machine name. --> Choose an available Windows 11 image and an eligible VM size. --> Create a username and password. --> Allow RDP access only from my own public IP address. --> Select Review + Create, then Create.
 </p>
 <br />
 
 <p>
-4. Connect to the Virtual Machine
+4. Connect to the Virtual Machine by using Remote Desktop
 <img width="1927" height="909" alt="image" src="https://github.com/user-attachments/assets/0276ba62-6bf9-4b83-820e-3637fa4ca242" />
 <img width="424" height="272" alt="image" src="https://github.com/user-attachments/assets/0d9ee4f5-1981-4e39-9cd8-4019836ed81a" />
 <img width="468" height="420" alt="image" src="https://github.com/user-attachments/assets/6d97bb5d-8e5f-4f17-973e-941fc8d8b082" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2100553d-f3f0-4a40-b06e-5ac0ae93f11d" />
 </p>
 <p>
-Show the Windows desktop running inside your Azure VM. Open the virtual machine in the Azure Portal.
-
-Select Connect, then RDP.
-
-Download the RDP file and open it.
-
-Enter the VM username and password when prompted.
+Show the Windows desktop running inside your Azure VM. Open the virtual machine in the Azure Portal. --> Select Connect, then RDP. --> Download the RDP file and open it. --> Enter the VM username and password when prompted.
 </p>
 <br />
 
@@ -109,11 +73,7 @@ Enter the VM username and password when prompted.
 <img width="1919" height="1036" alt="image" src="https://github.com/user-attachments/assets/eb5804f5-3c76-4cdd-91e2-41e2b11ad222" />
 </p>
 <p>
-  Once connected, open a browser inside the virtual machine.
-
-Visit WhatIsMyIPAddress.com and record the displayed IP address and location.
-
-Show the IP lookup from inside the VM, with private information hidden.
+Once connected, open a browser inside the virtual machine. --> Visit WhatIsMyIPAddress.com and record the displayed IP address and location. --> Show the IP lookup from inside the VM, with private information hidden.
 <br />
 
 <p>
@@ -124,17 +84,7 @@ Show the IP lookup from inside the VM, with private information hidden.
 
 </p>
 <p>
-Show the Proton VPN application installed inside the VM. On my personal computer, visit Proton VPN and create a free account.
-
-Inside the virtual machine, visit Proton VPN's Windows download page.
-
-Download and install the Windows application.
-
-Open Proton VPN and sign in.
-
-Connect to an available server in a different country.
-
-Visit WhatIsMyIPAddress.com again and record the new IP address and location.
+Show the Proton VPN application installed inside the VM. On my personal computer, visit Proton VPN and create a free account. --> Inside the virtual machine, visit Proton VPN's Windows download page. --> Download and install the Windows application. --> Open Proton VPN and sign in. --> Connect to an available server in a different country. --> Visit WhatIsMyIPAddress.com again and record the new IP address and location.
 </p>
 <br />
 
@@ -157,28 +107,18 @@ Show Proton VPN connected to your selected country.
 
 </p>
 <p>
-Show differences in Google, Amazon, or Disney with the VPN connected. While connected to the VPN, visit Google and Amazon.
-
-Observe any differences in language, regional content, or website location.
-
-Disconnect the VPN and compare the results.
+Show differences in Google, Amazon, or Disney with the VPN connected. While connected to the VPN, visit Google and Amazon. --> Observe any differences in language, regional content, or website location. --> Disconnect the VPN and compare the results.
 
 
 </p>
 <br />
 
 <p>
+7. Delete Resource Group
 <img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/cee47be5-f50d-48b2-80ff-c7728247d78e" />
 </p>
 <p>
-Return to the Azure Portal.
-
-Open Resource groups, select RG-VPN-Lab, and select Delete resource group.
-
-Enter the resource group name to confirm deletion.
-
-Verify that the resource group no longer appears.
-Show that your resource group has been deleted.
+Return to the Azure Portal. --> Open Resource groups, select VPN-Lab, and select Delete resource group. --> Enter the resource group name to confirm deletion. --> Verify that the resource group no longer appears. --> Show that your resource group has been deleted.
 </p>
 <br />
 
