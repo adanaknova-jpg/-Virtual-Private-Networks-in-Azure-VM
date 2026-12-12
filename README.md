@@ -85,7 +85,8 @@ Select Review + Create, then Create.
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1927" height="909" alt="image" src="https://github.com/user-attachments/assets/0276ba62-6bf9-4b83-820e-3637fa4ca242" />
+<img width="1927" height="909" alt="image" src="https://github.com/user-attachments/assets/102b379d-c912-4279-b530-4a8113b1a302" />
 </p>
 <p>
 Show the Windows desktop running inside your Azure VM. Open the virtual machine in the Azure Portal.
