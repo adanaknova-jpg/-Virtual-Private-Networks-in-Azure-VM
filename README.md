@@ -115,6 +115,7 @@ Show the IP lookup from inside the VM, with private information hidden.
 <p>
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2fc8c5d3-6c71-40dc-8904-5f5e91510e50" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/22a5e6ce-c43b-4687-85a6-346a4736d705" />
+<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/ddbc0021-82f6-426b-a196-f37483f8021c" />
 
 </p>
 <p>
