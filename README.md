@@ -24,10 +24,10 @@ This project demonstrates how to create and access a Windows 10 virtual machine 
 
 <h2>High-Level Steps</h2>
 
-- Step 1
-- Step 2
-- Step 3
-- Step 4
+- Step 1-3 Create Virtual Machine in Azure
+- Step 4 Connect through Remote Desktop
+- Step 5-6 Install and Test Proton VPN
+- Step 7-8 Delete Azure Resources
 
 <h2>Actions and Observations</h2>
 
