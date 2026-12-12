@@ -135,6 +135,8 @@ Visit WhatIsMyIPAddress.com again and record the new IP address and location.
 
 <p>
 <img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/426ce917-e434-47b7-86b0-39a17f7ea5ba" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/932570cc-f12a-4af4-96f5-a797cb241a0d" />
+
 </p>
 <p>
 Show Proton VPN connected to your selected country.
