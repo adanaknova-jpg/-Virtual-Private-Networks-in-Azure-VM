@@ -134,7 +134,7 @@ Visit WhatIsMyIPAddress.com again and record the new IP address and location.
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1919" height="1025" alt="image" src="https://github.com/user-attachments/assets/426ce917-e434-47b7-86b0-39a17f7ea5ba" />
 </p>
 <p>
 Show Proton VPN connected to your selected country.
