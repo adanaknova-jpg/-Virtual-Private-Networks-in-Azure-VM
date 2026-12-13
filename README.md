@@ -84,7 +84,7 @@ Once connected, open a browser inside the virtual machine. --> Visit WhatIsMyIPA
 
 </p>
 <p>
-Visit Proton VPN and create a free account. --> Inside the virtual machine, visit Proton VPN's Windows download page. --> Download and install the Windows application. --> Open Proton VPN and sign in. --> Connect to an available server in a different country. --> Visit WhatIsMyIPAddress.com again and record the new IP address and location.
+Visit Proton VPN and create a free account. --> Inside the virtual machine, visit Proton VPN's Windows download page. --> Download and install the Windows application. --> Open Proton VPN and sign in. --> Connect to an available server. --> Visit WhatIsMyIPAddress.com again and record the new IP address and location.
 </p>
 <br />
 
