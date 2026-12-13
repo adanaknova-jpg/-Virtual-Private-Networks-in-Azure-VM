@@ -65,7 +65,7 @@ In the Azure Portal, search for Virtual machines. --> Select Create, then Azure 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/2100553d-f3f0-4a40-b06e-5ac0ae93f11d" />
 </p>
 <p>
-Open the virtual machine in the Azure Portal. --> Select Connect, then RDP. --> Download the RDP file and open it. --> Enter the VM username and password when prompted.
+Open the virtual machine in the Azure Portal. --> Confirm VM status is running --> Copy public IP Address --> Open RDP on personal computer --> Paste public IP Address --> Select Connect, then RDP. --> Enter the VM username and password when prompted. --> Click Ok. 
 </p>
 <br />
 
@@ -118,7 +118,7 @@ While connected to the VPN, visit Google and Amazon. --> Observe any differences
 <img width="1919" height="916" alt="image" src="https://github.com/user-attachments/assets/cee47be5-f50d-48b2-80ff-c7728247d78e" />
 </p>
 <p>
-Return to the Azure Portal. --> Open Resource groups, select VPN-Lab, and select Delete resource group. --> Enter the resource group name to confirm deletion. --> Verify that the resource group no longer appears. --> Show that your resource group has been deleted.
+Return to the Azure Portal. --> Open Resource groups, select VPN-Lab, and select Delete resource group. --> Enter the resource group name to confirm deletion. --> Verify that the resource group no longer appears.
 </p>
 <br />
 
